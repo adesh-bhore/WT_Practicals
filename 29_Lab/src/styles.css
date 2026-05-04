@@ -1,0 +1,71 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #f8fafc;
+  background: #0f172a;
+}
+
+button {
+  font: inherit;
+}
+
+.clock-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.clock-panel {
+  width: min(100%, 520px);
+  padding: 40px 28px;
+  text-align: center;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  box-shadow: 0 24px 60px rgba(2, 6, 23, 0.32);
+}
+
+.clock-label {
+  margin: 0 0 18px;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: #93c5fd;
+}
+
+.clock-time {
+  margin: 0;
+  font-size: clamp(3rem, 12vw, 5.5rem);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.clock-button {
+  margin-top: 32px;
+  min-width: 140px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 6px;
+  color: #0f172a;
+  background: #7dd3fc;
+  cursor: pointer;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.clock-button:hover {
+  background: #bae6fd;
+  transform: translateY(-1px);
+}
+
+.clock-button:focus-visible {
+  outline: 3px solid #facc15;
+  outline-offset: 3px;
+}

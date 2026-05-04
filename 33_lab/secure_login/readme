@@ -1,0 +1,32 @@
+-- create database
+
+-- 1. Create the database
+CREATE DATABASE IF NOT EXISTS secure_login_db;
+
+-- 2. Switch to the newly created database
+USE secure_login_db;
+
+-- 3. Create the users table
+CREATE TABLE IF NOT EXISTS users (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(255) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    failed_attempts INT DEFAULT 0,
+    account_non_locked BOOLEAN DEFAULT TRUE,
+    lock_time BIGINT DEFAULT 0
+);
+
+-- run
+mvn clean spring-boot:run
+
+-- login at http://localhost:8080/login
+
+-- register at http://localhost:8080/register
+
+-- After 3 failed attempts you will be locked out for 1 minute
+
+-- after login you will be redirected to http://localhost:8080/ok
+
+-- after logout you will be redirected to http://localhost:8080/login
+
+-- error message is displayed at http://localhost:8080/login

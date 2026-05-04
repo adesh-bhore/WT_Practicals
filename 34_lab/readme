@@ -1,0 +1,30 @@
+-- remove comments from server.js
+
+-- install dependancies
+npm install express body-parser uuid
+
+-- run server
+node server.js
+
+-- test the endpoints using postman
+create
+POST http://localhost:3000/blogs
+{
+    "title": "Blog 1",
+    "content": "Content 1",
+    "author": "Author 1"
+}
+
+read
+GET http://localhost:3000/blogs
+
+update
+PUT http://localhost:3000/blogs/:id
+{
+    "title": "Updated Blog 1",
+    "content": "Updated Content 1",
+    "author": "Updated Author 1"
+}
+
+delete
+DELETE http://localhost:3000/blogs/:id

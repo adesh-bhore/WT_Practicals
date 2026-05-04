@@ -1,0 +1,34 @@
+Project files needed
+
+Copy the full 12_LAB folder
+Keep it inside:
+C:\xampp\htdocs\12_LAB
+Make sure these files are inside the folder:
+index.php
+register.php
+attendance.php
+view.php
+config.php
+database.sql
+Database needed
+
+Create a database named:
+attendance_system
+Import database.sql into phpMyAdmin
+Or manually create the tables from that SQL file
+Important settings
+
+MySQL port in your current setup is 3307
+So config.php must match that port
+If your  XAMPP uses a different MySQL port, they must change it in config.php
+
+How to run
+
+Open XAMPP
+Start Apache
+Start MySQL
+Open phpMyAdmin
+Create or select attendance_system
+Import database.sql
+Open browser and visit:
+http://localhost/12_LAB/index.php

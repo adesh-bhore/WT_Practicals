@@ -1,0 +1,41 @@
+http://localhost/complaint_system/student_login.php - for student login
+
+login Id - student1 
+password-1234
+
+http://localhost/complaint_system/admin_login.php  - for admin login
+login Id - admin   
+password- admin123
+
+
+
+Database
+CREATE DATABASE complaint_system;
+
+USE complaint_system;
+
+-- Student table
+CREATE TABLE students (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50),
+    password VARCHAR(50)
+);
+
+-- Admin table
+CREATE TABLE admin (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50),
+    password VARCHAR(50)
+);
+
+-- Complaints table
+CREATE TABLE complaints (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    student_name VARCHAR(50),
+    complaint TEXT,
+    date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- Sample data
+INSERT INTO students (username, password) VALUES ('student1', '1234');
+INSERT INTO admin (username, password) VALUES ('admin', 'admin123');

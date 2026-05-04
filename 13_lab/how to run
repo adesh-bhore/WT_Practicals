@@ -1,0 +1,40 @@
+Copy the full 13_lab folder
+Keep it inside:
+C:\xampp\htdocs\13_lab
+
+Make sure these files are inside the folder:
+
+index.php
+register.php
+login.php
+dashboard.php
+logout.php
+auth.php
+db.php
+style.css
+schema.sql
+Database needed
+
+Create a database named:
+lab_login_db
+
+Import schema.sql into phpMyAdmin
+Or manually create the table from that SQL file
+
+Important settings
+
+MySQL host in db.php is localhost
+MySQL username is root
+MySQL password is empty by default
+If your XAMPP MySQL port is different, update the connection only if your setup needs it
+This module uses sessions for login and cookies to remember the user and last login time
+How to run
+
+Open XAMPP
+Start Apache
+Start MySQL
+Open phpMyAdmin
+Create or select lab_login_db
+Import schema.sql
+Open browser and visit:
+http://localhost/13_lab/index.php

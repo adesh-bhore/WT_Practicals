@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration & Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1>SESSION MANAGEMENT SYSTEM</h1>
+    </header>
+
+    <div class="container">
+        <div class="search-bar">
+            <input type="text" placeholder="Search users, sessions, activities..." readonly>
+        </div>
+
+        <div class="cards-container">
+            <!-- Registration Card -->
+            <div class="card">
+                <div class="card-header">
+                    <h2>USER REGISTRATION</h2>
+                </div>
+                <div class="card-body">
+                    <div class="badge-container">
+                        <span class="badge badge-yellow">NEW USER</span>
+                        <span class="badge badge-pink">SIGN UP</span>
+                    </div>
+                    
+                    <form id="registerForm" method="POST" action="register.php">
+                        <div class="form-group">
+                            <label for="reg-name">Name:</label>
+                            <input type="text" id="reg-name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="reg-email">Email:</label>
+                            <input type="email" id="reg-email" name="email" required>
+                            <span class="error-message" id="reg-email-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="reg-password">Password:</label>
+                            <input type="password" id="reg-password" name="password" required>
+                        </div>
+                        
+                        <button type="submit" class="btn">Register</button>
+                    </form>
+
+                    <div class="info-section">
+                        <h3>Key Features:</h3>
+                        <ul>
+                            <li>Email format validation</li>
+                            <li>Secure password storage</li>
+                            <li>Cookie-based session management</li>
+                            <li>POST method for secure data transmission</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Login Card -->
+            <div class="card">
+                <div class="card-header">
+                    <h2>USER LOGIN</h2>
+                </div>
+                <div class="card-body">
+                    <div class="badge-container">
+                        <span class="badge badge-yellow">EXISTING USER</span>
+                        <span class="badge badge-pink">SIGN IN</span>
+                    </div>
+                    
+                    <form id="loginForm" method="POST" action="login.php">
+                        <div class="form-group">
+                            <label for="login-email">Email:</label>
+                            <input type="email" id="login-email" name="email" required>
+                            <span class="error-message" id="login-email-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="login-password">Password:</label>
+                            <input type="password" id="login-password" name="password" required>
+                        </div>
+                        
+                        <button type="submit" class="btn">Login</button>
+                    </form>
+
+                    <div class="info-section">
+                        <h3>Session Details:</h3>
+                        <ul>
+                            <li>Session stored in secure cookies</li>
+                            <li>Automatic session validation</li>
+                            <li>Remember me functionality</li>
+                            <li>Secure logout mechanism</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- GET Method Demo Card -->
+        <div class="card full-width">
+            <div class="card-header">
+                <h2>GET METHOD DEMO</h2>
+            </div>
+            <div class="card-body">
+                <div class="badge-container">
+                    <span class="badge badge-yellow">URL PARAMETERS</span>
+                    <span class="badge badge-pink">PUBLIC DATA</span>
+                </div>
+                
+                <form id="getForm" method="GET" action="process_get.php">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="get-name">Name:</label>
+                            <input type="text" id="get-name" name="name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="get-email">Email:</label>
+                            <input type="email" id="get-email" name="email">
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn">Submit via GET</button>
+                </form>
+
+                <div class="info-section">
+                    <h3>GET vs POST:</h3>
+                    <ul>
+                        <li><strong>GET:</strong> Data visible in URL, suitable for searches and filters</li>
+                        <li><strong>POST:</strong> Data hidden in request body, suitable for sensitive information</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

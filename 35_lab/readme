@@ -1,0 +1,26 @@
+-- remove comments from server.js
+
+-- install dependancies
+npm install express body-parser uuid
+
+-- run server
+node server.js
+
+-- test the endpoints using postman
+create
+POST http://localhost:3000/tasks
+{
+    "title": "Task 1"
+}
+
+read
+GET http://localhost:3000/tasks
+
+update
+PUT http://localhost:3000/tasks/:id
+{
+    "status": "completed"
+}
+
+delete
+DELETE http://localhost:3000/tasks/:id

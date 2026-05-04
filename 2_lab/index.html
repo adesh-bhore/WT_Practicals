@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIT Projects Hub - Brutalist Edition</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="brutal-header">
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h1 class="glitch-text" data-text="VIT PROJECTS">VIT PROJECTS</h1>
+                    <p class="subtitle">WHERE INNOVATION MEETS CHAOS</p>
+                </div>
+                <div class="col-md-4 text-end">
+                    <div class="rotating-box">
+                        <span class="year">2026</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container-fluid py-5">
+        <div class="row">
+            <div class="col-12">
+                <!-- Tab Navigation Pills -->
+                <div class="brutal-tabs-wrapper">
+                    <ul class="nav nav-pills brutal-pills mb-5" id="projectTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active brutal-pill" id="sdp-tab" data-bs-toggle="pill" 
+                                    data-bs-target="#sdp" type="button" role="tab" aria-controls="sdp" 
+                                    aria-selected="true">
+                                <span class="pill-number">01</span>
+                                <span class="pill-text">SDP</span>
+                                <span class="pill-arrow">→</span>
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link brutal-pill" id="edi-tab" data-bs-toggle="pill" 
+                                    data-bs-target="#edi" type="button" role="tab" aria-controls="edi" 
+                                    aria-selected="false">
+                                <span class="pill-number">02</span>
+                                <span class="pill-text">EDI</span>
+                                <span class="pill-arrow">→</span>
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link brutal-pill" id="dt-tab" data-bs-toggle="pill" 
+                                    data-bs-target="#dt" type="button" role="tab" aria-controls="dt" 
+                                    aria-selected="false">
+                                <span class="pill-number">03</span>
+                                <span class="pill-text">DT</span>
+                                <span class="pill-arrow">→</span>
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link brutal-pill" id="course-tab" data-bs-toggle="pill" 
+                                    data-bs-target="#course" type="button" role="tab" aria-controls="course" 
+                                    aria-selected="false">
+                                <span class="pill-number">04</span>
+                                <span class="pill-text">COURSE</span>
+                                <span class="pill-arrow">→</span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Tab Content -->
+                <div class="tab-content brutal-content" id="projectTabsContent">
+                    <!-- SDP Tab -->
+                    <div class="tab-pane fade show active" id="sdp" role="tabpanel" aria-labelledby="sdp-tab">
+                        <div class="brutal-card">
+                            <div class="card-header-brutal">
+                                <h2 class="card-title-brutal">SKILL DEVELOPMENT PROGRAM</h2>
+                                <div class="card-badge">ESSENTIAL</div>
+                            </div>
+                            <div class="card-body-brutal">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="info-block">
+                                            <h3 class="info-title">WHAT IS IT?</h3>
+                                            <p class="info-text">SDP is a comprehensive skill enhancement initiative designed to bridge the gap between academic learning and industry requirements. Students engage in hands-on training across various domains.</p>
+                                        </div>
+                                        <div class="info-block">
+                                            <h3 class="info-title">KEY FEATURES</h3>
+                                            <ul class="brutal-list">
+                                                <li>Industry-aligned curriculum</li>
+                                                <li>Practical workshops & bootcamps</li>
+                                                <li>Certification opportunities</li>
+                                                <li>Expert mentorship programs</li>
+                                                <li>Real-world project exposure</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="info-block">
+                                            <h3 class="info-title">RELEVANCE</h3>
+                                            <div class="relevance-grid">
+                                                <div class="relevance-item">
+                                                    <span class="relevance-icon">▣</span>
+                                                    <span class="relevance-label">Career Ready</span>
+                                                </div>
+                                                <div class="relevance-item">
+                                                    <span class="relevance-icon">▲</span>
+                                                    <span class="relevance-label">Skill Boost</span>
+                                                </div>
+                                                <div class="relevance-item">
+                                                    <span class="relevance-icon">◆</span>
+                                                    <span class="relevance-label">Industry Focus</span>
+                                                </div>
+                                                <div class="relevance-item">
+                                                    <span class="relevance-icon">►</span>
+                                                    <span class="relevance-label">Fast Track</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="stats-box">
+                                            <div class="stat-item">
+                                                <span class="stat-number">85%</span>
+                                                <span class="stat-label">Placement Rate</span>
+                                            </div>
+                                            <div class="stat-item">
+                                                <span class="stat-number">50+</span>
+                                                <span class="stat-label">Skill Tracks</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- EDI Tab -->
+                    <div class="tab-pane fade" id="edi" role="tabpanel" aria-labelledby="edi-tab">
+                        <div class="brutal-card">
+                            <div class="card-header-brutal">
+                                <h2 class="card-title-brutal">ENTREPRENEURSHIP DEVELOPMENT & INNOVATION</h2>
+                                <div class="card-badge">DISRUPTIVE</div>
+                            </div>
+                            <div class="card-body-brutal">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="info-block">
+                                            <h3 class="info-title">WHAT IS IT?</h3>
+                                            <p class="info-text">EDI cultivates entrepreneurial mindset and innovation capabilities. It empowers students to transform ideas into viable startups through structured incubation and mentorship.</p>
+                                        </div>
+                                        <div class="info-block">
+                                            <h3 class="info-title">KEY FEATURES</h3>
+                                            <ul class="brutal-list">
+                                                <li>Startup incubation support</li>
+                                                <li>Funding & investment guidance</li>
+                                                <li>Business model workshops</li>
+                                                <li>Pitch deck development</li>
+                                                <li>Networking with investors</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="info-block">
+                                            <h3 class="info-title">RELEVANCE</h3>
+                                            <div class="relevance-grid">
+                                                <div class="relevance-item">
+                                                    <span class="relevance-icon">◉</span>
+                                                    <span class="relevance-label">Innovation Hub</span>
+                                                </div>
+                                                <div class="relevance-item">
+                                                    <span class="relevance-icon">■</span>
+                                                    <span class="relevance-label">Startup Culture</span>
+                                                </div>
+                                                <div class="relevance-item">
+                                                    <span class="relevance-icon">●</span>
+                                                    <span class="relevance-label">Funding Access</span>
+                                                </div>
+                                                <div class="relevance-item">
+                                                    <span class="relevance-icon">★</span>
+                                                    <span class="relevance-label">Dream Builder</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="stats-box">
+                                            <div class="stat-item">
+                                                <span class="stat-number">120+</span>
+                                                <span class="stat-label">Startups Launched</span>
+                                            </div>
+                                            <div class="stat-item">
+                                                <span class="stat-number">₹5Cr+</span>
+                                                <span class="stat-label">Funding Raised</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DT Tab -->
+                    <div class="tab-pane fade" id="dt" role="tabpanel" aria-labelledby="dt-tab">
+                        <div class="brutal-card">
+                            <div class="card-header-brutal">
+                                <h2 class="card-title-brutal">DESIGN THINKING</h2>
+                                <div class="card-badge">CREATIVE</div>
+                            </div>
+                            <div class="card-body-brutal">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="info-block">
+                                            <h3 class="info-title">WHAT IS IT?</h3>
+                                            <p class="info-text">Design Thinking is a human-centered approach to innovation that integrates user needs, technology possibilities, and business requirements to create impactful solutions.</p>
+                                        </div>
+                                        <div class="info-block">
+                                            <h3 class="info-title">KEY FEATURES</h3>
+                                            <ul class="brutal-list">
+                                                <li>Empathy-driven problem solving</li>
+                                                <li>Rapid prototyping techniques</li>
+                                                <li>User research methodologies</li>
+                                                <li>Iterative design processes</li>
+                                                <li>Cross-functional collaboration</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="info-block">
+                                            <h3 class="info-title">RELEVANCE</h3>
+                                            <div class="relevance-grid">
+                                                <div class="relevance-item">
+                                                    <span class="relevance-icon">◈</span>
+                                                    <span class="relevance-label">Creative Thinking</span>
+                                                </div>
+                                                <div class="relevance-item">
+                                                    <span class="relevance-icon">◘</span>
+                                                    <span class="relevance-label">Problem Solving</span>
+                                                </div>
+                                                <div class="relevance-item">
+                                                    <span class="relevance-icon">▼</span>
+                                                    <span class="relevance-label">User Centric</span>
+                                                </div>
+                                                <div class="relevance-item">
+                                                    <span class="relevance-icon">◐</span>
+                                                    <span class="relevance-label">Iterative</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="stats-box">
+                                            <div class="stat-item">
+                                                <span class="stat-number">200+</span>
+                                                <span class="stat-label">Projects Completed</span>
+                                            </div>
+                                            <div class="stat-item">
+                                                <span class="stat-number">95%</span>
+                                                <span class="stat-label">Success Rate</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course Projects Tab -->
+                    <div class="tab-pane fade" id="course" role="tabpanel" aria-labelledby="course-tab">
+                        <div class="brutal-card">
+                            <div class="card-header-brutal">
+                                <h2 class="card-title-brutal">COURSE PROJECTS</h2>
+                                <div class="card-badge">ACADEMIC</div>
+                            </div>
+                            <div class="card-body-brutal">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="info-block">
+                                            <h3 class="info-title">WHAT IS IT?</h3>
+                                            <p class="info-text">Course Projects are integrated learning experiences where students apply theoretical knowledge to solve real-world problems, fostering deep understanding and practical skills.</p>
+                                        </div>
+                                        <div class="info-block">
+                                            <h3 class="info-title">KEY FEATURES</h3>
+                                            <ul class="brutal-list">
+                                                <li>Theory-to-practice application</li>
+                                                <li>Multidisciplinary integration</li>
+                                                <li>Faculty-guided research</li>
+                                                <li>Peer collaboration</li>
+                                                <li>Portfolio development</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="info-block">
+                                            <h3 class="info-title">RELEVANCE</h3>
+                                            <div class="relevance-grid">
+                                                <div class="relevance-item">
+                                                    <span class="relevance-icon">▪</span>
+                                                    <span class="relevance-label">Deep Learning</span>
+                                                </div>
+                                                <div class="relevance-item">
+                                                    <span class="relevance-icon">◆</span>
+                                                    <span class="relevance-label">Research Skills</span>
+                                                </div>
+                                                <div class="relevance-item">
+                                                    <span class="relevance-icon">◇</span>
+                                                    <span class="relevance-label">Team Work</span>
+                                                </div>
+                                                <div class="relevance-item">
+                                                    <span class="relevance-icon">▬</span>
+                                                    <span class="relevance-label">Analytics</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="stats-box">
+                                            <div class="stat-item">
+                                                <span class="stat-number">1000+</span>
+                                                <span class="stat-label">Projects/Year</span>
+                                            </div>
+                                            <div class="stat-item">
+                                                <span class="stat-number">40+</span>
+                                                <span class="stat-label">Domains</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Info Box -->
+        <div class="floating-info" id="floatingInfo">
+            <div class="floating-content">
+                <span class="floating-icon">►</span>
+                <span class="floating-text">CLICK TABS TO EXPLORE</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="brutal-footer">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="footer-text">© 2026 VIT PROJECTS HUB</p>
+                    <p class="footer-subtext">BUILDING THE FUTURE, ONE PROJECT AT A TIME</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">ABOUT</a>
+                        <a href="#" class="footer-link">CONTACT</a>
+                        <a href="#" class="footer-link">RESOURCES</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

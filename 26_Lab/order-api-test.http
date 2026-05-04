@@ -1,0 +1,32 @@
+### Create Order
+POST http://localhost:8081/orders
+Content-Type: application/json
+
+{
+  "customerName": "Asha",
+  "productName": "Laptop",
+  "quantity": 1,
+  "price": 55000,
+  "status": "CREATED"
+}
+
+### Get All Orders
+GET http://localhost:8081/orders
+
+### Get Order By ID
+GET http://localhost:8081/orders/1
+
+### Update Order
+PUT http://localhost:8081/orders/1
+Content-Type: application/json
+
+{
+  "customerName": "Asha",
+  "productName": "Laptop",
+  "quantity": 2,
+  "price": 55000,
+  "status": "UPDATED"
+}
+
+### Delete Order
+DELETE http://localhost:8081/orders/1

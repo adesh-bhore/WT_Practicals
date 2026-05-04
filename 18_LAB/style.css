@@ -1,0 +1,30 @@
+body {
+    font-family: Arial;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 50px;
+}
+
+input, select, textarea {
+    padding: 8px;
+    margin: 5px;
+    width: 250px;
+}
+
+textarea {
+    height: 80px;
+}
+
+input[type="submit"] {
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: darkblue;
+}

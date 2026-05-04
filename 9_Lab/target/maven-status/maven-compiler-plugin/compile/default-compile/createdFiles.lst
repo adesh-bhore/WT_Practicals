@@ -1,0 +1,5 @@
+com\wtlab\assign9\controller\ProductController.class
+com\wtlab\assign9\Assign9Application.class
+com\wtlab\assign9\config\SecurityConfig.class
+com\wtlab\assign9\model\Product.class
+com\wtlab\assign9\repository\ProductRepository.class

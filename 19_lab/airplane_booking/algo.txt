@@ -1,0 +1,10 @@
+1. Initialize seats as Available
+2. Display all seats
+3. Take seat number input
+4. If seat is Available:
+       Mark as Booked
+   Else:
+       Show already booked
+5. Display updated seating
+
+cmd - http://localhost/19_lab/airplane_booking/index.php

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Array Operations Toolkit</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>JAVASCRIPT ARRAY OPERATIONS TOOLKIT</h1>
+    </header>
+
+    <main>
+        <div class="search-container">
+            <input type="text" id="arrayInput" placeholder="Enter array elements separated by commas (e.g., 5, 2, 8, 1, 9)">
+            <button onclick="setArray()">Set Array</button>
+        </div>
+
+        <div class="current-array">
+            <h3>Current Array:</h3>
+            <div id="currentArray" class="array-display">[]</div>
+        </div>
+
+        <div class="operations-grid">
+            <!-- Reverse Operation -->
+            <div class="operation-card">
+                <div class="card-header">
+                    <h2>REVERSE ARRAY</h2>
+                    <span class="badge badge-yellow">ARRAY MANIPULATION</span>
+                </div>
+                <div class="card-content">
+                    <p><strong>Operation:</strong> Reverse the order of elements</p>
+                    <p><strong>Method:</strong> Array.reverse() / Custom implementation</p>
+                    <button onclick="reverseArray()" class="btn-primary">Reverse Array</button>
+                    <div class="result" id="reverseResult"></div>
+                </div>
+            </div>
+
+            <!-- Sorting Operations -->
+            <div class="operation-card">
+                <div class="card-header">
+                    <h2>SORTING METHODS</h2>
+                    <span class="badge badge-pink">SORTING ALGORITHMS</span>
+                </div>
+                <div class="card-content">
+                    <p><strong>Operation:</strong> Sort array elements</p>
+                    <p><strong>Methods:</strong> Multiple sorting algorithms</p>
+                    <div class="button-group">
+                        <button onclick="sortAscending()" class="btn-secondary">Sort Ascending</button>
+                        <button onclick="sortDescending()" class="btn-secondary">Sort Descending</button>
+                        <button onclick="bubbleSort()" class="btn-secondary">Bubble Sort</button>
+                    </div>
+                    <div class="result" id="sortResult"></div>
+                </div>
+            </div>
+
+            <!-- Searching Operations -->
+            <div class="operation-card">
+                <div class="card-header">
+                    <h2>SEARCHING METHODS</h2>
+                    <span class="badge badge-yellow">SEARCH ALGORITHMS</span>
+                </div>
+                <div class="card-content">
+                    <p><strong>Operation:</strong> Find elements in array</p>
+                    <p><strong>Methods:</strong> Linear & Binary Search</p>
+                    <input type="text" id="searchValue" placeholder="Enter value to search" class="search-input">
+                    <div class="button-group">
+                        <button onclick="linearSearch()" class="btn-secondary">Linear Search</button>
+                        <button onclick="binarySearch()" class="btn-secondary">Binary Search</button>
+                    </div>
+                    <div class="result" id="searchResult"></div>
+                </div>
+            </div>
+
+            <!-- Additional Operations -->
+            <div class="operation-card">
+                <div class="card-header">
+                    <h2>ADDITIONAL OPERATIONS</h2>
+                    <span class="badge badge-pink">ARRAY METHODS</span>
+                </div>
+                <div class="card-content">
+                    <p><strong>Operation:</strong> Various array operations</p>
+                    <p><strong>Methods:</strong> Min, Max, Sum, Average</p>
+                    <div class="button-group">
+                        <button onclick="findMin()" class="btn-secondary">Find Min</button>
+                        <button onclick="findMax()" class="btn-secondary">Find Max</button>
+                        <button onclick="calculateSum()" class="btn-secondary">Calculate Sum</button>
+                        <button onclick="calculateAverage()" class="btn-secondary">Calculate Average</button>
+                    </div>
+                    <div class="result" id="additionalResult"></div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

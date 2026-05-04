@@ -1,0 +1,40 @@
+Database needed
+Create a database named:
+
+bookstore_db
+Import SQL
+
+Open phpMyAdmin
+Create or select bookstore_db
+Import bookstore.sql
+Or run the SQL manually in phpMyAdmin
+Important settings
+
+MySQL host in application.properties is localhost
+MySQL port is 3307 for XAMPP in your setup
+MySQL username is root
+MySQL password is empty
+Login uses sessions
+Admin CRUD is only for ADMIN
+Normal users can only login and view catalog
+No default books are added
+How to run
+
+Open XAMPP
+Start Apache
+Start MySQL
+Open phpMyAdmin
+Create or select bookstore_db
+Import bookstore.sql
+Run the Spring Boot app
+.\apache-maven-3.9.9\bin\mvn.cmd spring-boot:run
+
+Open browser and visit:
+http://localhost:8080/home
+Admin login
+
+Email: admin@booknest.com
+Password: admin123
+Admin page
+
+http://localhost:8080/admin/books

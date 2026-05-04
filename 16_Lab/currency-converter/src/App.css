@@ -1,0 +1,37 @@
+body {
+  font-family: Arial;
+  background: #eeeeee;
+}
+
+.container {
+  width: 250px;
+  margin: 80px auto;
+  padding: 15px;
+  background: white;
+  text-align: center;
+  border: 1px solid #ccc;
+}
+
+h2 {
+  color: black;       
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+input {
+  width: 90%;
+  padding: 6px;
+  margin: 15px 0;
+}
+
+button {
+  width: 100%;
+  padding: 6px;
+  background: blue;
+  color: white;
+  border: none;
+}
+
+h3 {
+  margin-top: 10px;
+}

@@ -1,0 +1,11 @@
+http://localhost/20_lab/tictactoe/index.php
+
+algo
+1. Initialize 3x3 board
+2. Assign first player as X
+3. On each move:
+     - Mark cell if empty
+     - Switch player
+4. Check winning conditions
+5. If winner found → display
+6. Allow reset

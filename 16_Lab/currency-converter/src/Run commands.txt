@@ -1,0 +1,19 @@
+Replace App.jsx with:actual App.jsx
+Replace (App.css) with actual App.css
+main.jsx (No change needed)
+
+npm create vite@latest currency-converter
+
+Select:
+Framework → React
+Variant → JavaScript
+
+cd currency-converter
+npm install
+
+Run command-npm run dev
+
+http://localhost:5173
+
+Formula Used 
+rupees = dollars × 83

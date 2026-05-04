@@ -1,0 +1,9 @@
+{
+  "name": "library-book-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js library book manager",
+  "scripts": {
+    "start": "node --no-warnings server.js"
+  }
+}

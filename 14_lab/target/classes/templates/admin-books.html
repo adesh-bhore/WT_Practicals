@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Store | Admin Books</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div th:replace="~{fragments/navbar :: topnav}"></div>
+
+    <main class="page-shell">
+        <div class="container">
+            <div class="simple-card mb-4">
+                <h2 class="h4 mb-3">Admin Book Management</h2>
+                <form th:action="@{/admin/books/save}" th:object="${book}" method="post">
+                    <input type="hidden" th:field="*{id}">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label">Title</label>
+                            <input type="text" class="form-control" th:field="*{title}">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Author</label>
+                            <input type="text" class="form-control" th:field="*{author}">
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label">Category</label>
+                            <input type="text" class="form-control" th:field="*{category}">
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label">Price</label>
+                            <input type="number" step="0.01" class="form-control" th:field="*{price}">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Description</label>
+                            <textarea class="form-control" rows="3" th:field="*{description}"></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button class="btn btn-book" type="submit">Save Book</button>
+                            <a class="btn btn-outline-secondary" th:href="@{/admin/books}">Clear</a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <div class="simple-card">
+                <div class="table-responsive">
+                    <table class="table align-middle mb-0">
+                        <thead>
+                            <tr>
+                                <th>Title</th>
+                                <th>Author</th>
+                                <th>Category</th>
+                                <th>Price</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr th:each="b : ${books}">
+                                <td th:text="${b.title}"></td>
+                                <td th:text="${b.author}"></td>
+                                <td th:text="${b.category}"></td>
+                                <td th:text="'Rs. ' + ${b.price}"></td>
+                                <td>
+                                    <a class="btn btn-sm btn-outline-primary" th:href="@{'/admin/books/edit/' + ${b.id}}">Edit</a>
+                                    <a class="btn btn-sm btn-outline-danger" th:href="@{'/admin/books/delete/' + ${b.id}}">Delete</a>
+                                </td>
+                            </tr>
+                            <tr th:if="${#lists.isEmpty(books)}">
+                                <td colspan="5" class="text-center py-4">No books added yet.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
