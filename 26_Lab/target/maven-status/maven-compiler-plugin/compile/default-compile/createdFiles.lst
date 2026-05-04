@@ -1,0 +1,4 @@
+com\wtlab\ordermanagement\OrderManagementApplication.class
+com\wtlab\ordermanagement\model\CustomerOrder.class
+com\wtlab\ordermanagement\repository\CustomerOrderRepository.class
+com\wtlab\ordermanagement\controller\OrderController.class

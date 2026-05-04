@@ -1,9 +1,9 @@
-D:\VIT\6TH_SEM\WT\LAB_EXAM\33_lab\src\main\java\com\example\securelogin\repository\UserRepository.java
-D:\VIT\6TH_SEM\WT\LAB_EXAM\33_lab\src\main\java\com\example\securelogin\controller\AuthController.java
-D:\VIT\6TH_SEM\WT\LAB_EXAM\33_lab\src\main\java\com\example\securelogin\security\LoginSuccessHandler.java
-D:\VIT\6TH_SEM\WT\LAB_EXAM\33_lab\src\main\java\com\example\securelogin\security\LoginFailureHandler.java
-D:\VIT\6TH_SEM\WT\LAB_EXAM\33_lab\src\main\java\com\example\securelogin\security\CustomUserDetailsService.java
-D:\VIT\6TH_SEM\WT\LAB_EXAM\33_lab\src\main\java\com\example\securelogin\service\UserService.java
-D:\VIT\6TH_SEM\WT\LAB_EXAM\33_lab\src\main\java\com\example\securelogin\SecureLoginApplication.java
-D:\VIT\6TH_SEM\WT\LAB_EXAM\33_lab\src\main\java\com\example\securelogin\entity\User.java
-D:\VIT\6TH_SEM\WT\LAB_EXAM\33_lab\src\main\java\com\example\securelogin\config\SecurityConfig.java
+D:\6th Sem\WT\WT Exam\33_lab\secure_login\src\main\java\com\example\securelogin\controller\AuthController.java
+D:\6th Sem\WT\WT Exam\33_lab\secure_login\src\main\java\com\example\securelogin\repository\UserRepository.java
+D:\6th Sem\WT\WT Exam\33_lab\secure_login\src\main\java\com\example\securelogin\security\CustomUserDetailsService.java
+D:\6th Sem\WT\WT Exam\33_lab\secure_login\src\main\java\com\example\securelogin\security\LoginFailureHandler.java
+D:\6th Sem\WT\WT Exam\33_lab\secure_login\src\main\java\com\example\securelogin\service\UserService.java
+D:\6th Sem\WT\WT Exam\33_lab\secure_login\src\main\java\com\example\securelogin\SecureLoginApplication.java
+D:\6th Sem\WT\WT Exam\33_lab\secure_login\src\main\java\com\example\securelogin\config\SecurityConfig.java
+D:\6th Sem\WT\WT Exam\33_lab\secure_login\src\main\java\com\example\securelogin\security\LoginSuccessHandler.java
+D:\6th Sem\WT\WT Exam\33_lab\secure_login\src\main\java\com\example\securelogin\entity\User.java
